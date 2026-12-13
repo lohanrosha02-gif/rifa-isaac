@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#09090b">
+  <meta name="theme-color" content="#f4f3ef">
   <meta name="description" content="Painel privado para organizar o Chá Rifa do Isaac, com controle dos números, nomes, celulares e pagamentos.">
   <title>LobiRifa | Chá Rifa do Isaac</title>
   <style>
@@ -58,7 +58,73 @@ html[data-theme="dark"] .flloro-footer-word strong,body[data-theme="dark"] .fllo
 @media(max-width:480px){.flloro-footer.flloro-horizontal{gap:12px!important;padding:24px 10px!important}.flloro-horizontal .flloro-footer-word{font-size:20px!important}.flloro-horizontal .flloro-footer-mark{width:30px;height:4px}.flloro-horizontal .flloro-rights{font-size:10px!important}}
 @media(max-width:300px){.flloro-footer.flloro-horizontal{flex-wrap:wrap!important}.flloro-horizontal .flloro-separator{display:none}}
 </style>
-</head>
+<style id="flloro-theme-switch-v1">
+.flloro-theme-switch{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:8px 12px;border-radius:9px;border:1px solid #393641;background:#1e1b25;color:#e9e5ef;font:600 12px system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.flloro-theme-switch svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.flloro-theme-switch [data-icon="moon"]{display:none}
+html[data-theme="light"] .flloro-theme-switch{background:#fff;border-color:#dedbe3;color:#50435b}
+html[data-theme="light"] .flloro-theme-switch [data-icon="sun"]{display:none}
+html[data-theme="light"] .flloro-theme-switch [data-icon="moon"]{display:block}
+.flloro-theme-switch:hover{border-color:#c000ff}
+.flloro-theme-switch:focus-visible{outline:2px solid #a000d4;outline-offset:3px}
+@media(max-width:590px){.flloro-theme-switch{padding:8px;min-width:37px;min-height:37px}.flloro-theme-switch .theme-label{display:none}}
+@media print{.flloro-theme-switch{display:none!important}}
+</style><style id="lobirifa-offwhite-2026">
+html[data-theme="light"]{color-scheme:light;--navy:#8200b5;--deep:#25242a;--blue:#8200b5;--blue-soft:#f3e7f9;--blue-50:#f8f7f4;--sand:#fff2df;--orange:#8200b5;--ink:#202027;--muted:#686773;--border:#e6e3e0;--shadow:0 12px 36px #25202b09;--flloro-bg:#f4f3ef;--flloro-panel:#fff;--flloro-raised:#f4f2f5;--flloro-line:#e6e3e0;--flloro-text:#202027;--flloro-muted:#686773}
+html[data-theme="light"] body{background:#f4f3ef!important;color:#202027!important;accent-color:#8700ba}
+html[data-theme="light"] :is(.hero,.stat-card,.panel,.search-field,.diaper-guide,.selected-number,.privacy-note,.poster-dialog){background:#fff!important;color:#202027!important;border-color:#e6e3e0!important}
+html[data-theme="light"] .hero-foot{background:#f8f7f4!important;color:#202027!important;border-color:#e6e3e0!important}
+html[data-theme="light"] :is(.filter,.status-choice span,.payment-choice span,.row-action,.empty-state,.buyers-table th){background:#f4f2f5!important;color:#50435b!important;border-color:#e3dfe7!important}
+html[data-theme="light"] :is(.btn-primary,.filter.active,.brand-mark){background:#8700ba!important;color:#fff!important;border-color:#8700ba!important}
+html[data-theme="light"] :is(.btn-ghost,.btn-outline,.btn-subtle,.price-stamp,.buyers-table tbody tr:hover){background:#fff!important;color:#50435b!important;border-color:#e3dfe7!important}
+html[data-theme="light"] .price-stamp{border-color:#d5afd9!important}
+html[data-theme="light"] :is(.brand strong span,.eyebrow,.heart,.tiny-bubble,.search-field span){color:#8200b5!important}
+html[data-theme="light"] .num-button:not(.pago):not(.reservado){background:#f8f6fa!important;color:#50435b!important;border-color:#dedbe3!important}
+html[data-theme="light"] .num-button.range-m:not(.pago):not(.reservado){background:#fff5e9!important;color:#83512e!important;border-color:#eed4b4!important}
+html[data-theme="light"] .num-button.range-g:not(.pago):not(.reservado){background:#edf7ee!important;color:#376653!important;border-color:#c5dec9!important}
+html[data-theme="light"] :is(.num-button.pago,.state-pill.pago){background:#d9f3e7!important;color:#19634d!important;border-color:#76bc9e!important}
+html[data-theme="light"] :is(.num-button.reservado,.state-pill.reservado){background:#ffe3bb!important;color:#794718!important;border-color:#d99b42!important}
+html[data-theme="light"] .num-button.selected{outline-color:#8700ba}
+html[data-theme="light"] :is(input:not([type=checkbox]):not([type=radio]):not([type=color]):not([type=range]),textarea,select){background:#fff!important;color:#202027!important;border-color:#dedbe3!important}
+html[data-theme="light"] :is(input,textarea)::placeholder{color:#777481!important}
+html[data-theme="light"] .search-field input{background:transparent!important}
+html[data-theme="light"] :is(.status-choice input[value=livre]:checked+span,.payment-choice input[value=""]:checked+span){background:#f2e4fa!important;color:#72009d!important;border-color:#c992e0!important}
+html[data-theme="light"] .status-choice input[value=reservado]:checked+span{background:#fff0db!important;color:#955b22!important;border-color:#d79a44!important}
+html[data-theme="light"] :is(.status-choice input[value=pago]:checked+span,.payment-choice input[value=pix]:checked+span){background:#daf4e9!important;color:#19634d!important;border-color:#76bc9e!important}
+html[data-theme="light"] .payment-choice input[value=fralda]:checked+span{background:#f2e4fa!important;color:#72009d!important;border-color:#c992e0!important}
+html[data-theme="light"] :is(.status-fieldset legend,.field>span,.diaper-guide>strong,.buyers-table td strong,.privacy-note strong){color:#36313e}
+html[data-theme="light"] :is(.legend,.payment-hint,.field>small,.field span small,.buyers-table td,.footer){color:#686773}
+html[data-theme="light"] .buyers-table td{border-color:#e6e3e0}
+html[data-theme="light"] .stat-card{box-shadow:0 2px 8px #28202e08;border-top-color:#b697c5!important}
+html[data-theme="light"] .stat-reserved{border-top-color:#d99b42!important}
+html[data-theme="light"] :is(.stat-paid,.stat-diapers-paid){border-top-color:#76bc9e!important}
+html[data-theme="light"] .stat-revenue{border-top-color:#8700ba!important}
+html[data-theme="light"] .selected-number{background:#f2e4fa!important;color:#72009d!important;border-color:#d6b2e8!important}
+html[data-theme="light"] .toast{background:#fff;color:#25242a;border:1px solid #d7b2e8;box-shadow:0 8px 25px #30243815}
+html[data-theme="light"] .close-modal{background:#f4f2f5;color:#50435b}
+html[data-theme="light"] #sync-panel details{background:#fff!important;color:#202027!important;border-color:#e6e3e0!important}
+html[data-theme="light"] #sync-panel button{background:#f4f2f5!important;color:#50435b!important;border-color:#dedbe3!important}
+html[data-theme="light"] #sync-panel #sync-status{color:#686773!important}
+html[data-theme="light"] .flloro-footer.flloro-horizontal{background:transparent!important;color:#686773!important}
+html[data-theme="light"] .flloro-horizontal .flloro-footer-word{color:#686773!important}
+html[data-theme="light"] .flloro-horizontal .flloro-footer-word strong{color:#25242a!important}
+html[data-theme="light"] .flloro-horizontal .flloro-footer-mark{background:#c000ff;box-shadow:none}
+html[data-theme="light"] .flloro-horizontal .flloro-separator{background:#c000ff66}
+html[data-theme="light"] .flloro-horizontal .flloro-rights{color:#686773!important}
+html[data-theme="dark"] :is(.buyers-table td,.field>span,.status-fieldset legend,.diaper-guide>strong,.privacy-note strong,.legend){color:#d1cbd9}
+html[data-theme="dark"] .buyers-table td{border-color:#302a3b}
+html[data-theme="dark"] .buyers-table td strong{color:#e8d8f6}
+html[data-theme="dark"] .selected-number{color:#d9adf3!important}
+html[data-theme="dark"] .num-button.selected{outline-color:#c084fc}
+html[data-theme="dark"] .status-choice input[value=pago]:checked+span,html[data-theme="dark"] .payment-choice input[value=pix]:checked+span{background:#16362d!important;color:#a7f3d0!important;border-color:#39846d!important}
+html[data-theme="dark"] .status-choice input[value=reservado]:checked+span{background:#3a2a14!important;color:#fcd98b!important;border-color:#a97730!important}
+html[data-theme="dark"] .payment-choice input[value=fralda]:checked+span{background:#33204c!important;color:#ead7ff!important;border-color:#a855f7!important}
+@media(max-width:590px){.header-actions{flex-wrap:wrap;justify-content:flex-end}.topbar{gap:8px}.brand{min-width:0}.brand small{line-height:1.3}}
+</style><script id="flloro-theme-init-v1">
+(()=>{const key="lobirifa-theme-v1",root=document.documentElement;let theme='light';try{const stored=localStorage.getItem(key);if(stored==='dark'||stored==='light')theme=stored}catch{}
+function apply(next,persist){theme=next;root.dataset.theme=theme;const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=theme==='light'?'#f4f3ef':'#09090b';const b=document.getElementById('flloroThemeSwitch');if(b){const label=theme==='light'?'Tema escuro':'Tema claro';b.setAttribute('aria-label','Ativar '+label.toLowerCase());b.title=label;b.setAttribute('aria-pressed',String(theme==='dark'));b.querySelector('.theme-label').textContent=label}if(persist){try{localStorage.setItem(key,theme)}catch{}}}
+apply(theme,false);document.addEventListener('DOMContentLoaded',()=>{apply(theme,false);const b=document.getElementById('flloroThemeSwitch');if(b)b.addEventListener('click',()=>apply(theme==='light'?'dark':'light',true))});})();
+</script></head>
 <body>
   <div class="page-shell">
     <header class="topbar">
@@ -69,7 +135,7 @@ html[data-theme="dark"] .flloro-footer-word strong,body[data-theme="dark"] .fllo
           <small>Organização dos números</small>
         </div>
       </div>
-      <div class="header-actions">
+      <div class="header-actions"><button type="button" class="flloro-theme-switch" id="flloroThemeSwitch" aria-label="Alternar tema claro e escuro"><svg data-icon="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg><svg data-icon="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14.5A9 9 0 0 1 9.5 3.2 9 9 0 1 0 20.8 14.5Z"/></svg><span class="theme-label">Tema escuro</span></button>
         <button type="button" class="btn btn-ghost" id="viewPosterBtn"><span aria-hidden="true">▧</span> Ver arte</button>
         <button type="button" class="btn btn-outline" id="downloadPosterBtn"><span aria-hidden="true">🖼</span> Baixar arte atualizada</button>
         <button type="button" class="btn btn-primary" id="backupBtn"><span aria-hidden="true">↓</span> Salvar backup</button>
